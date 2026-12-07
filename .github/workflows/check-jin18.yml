@@ -1,0 +1,26 @@
+name: jin18 Deep Check (API + Playback)
+
+on:
+  schedule:
+    - cron: "30 19 * * *"  # daily 03:30 CST, after Fork-sync and build-check
+  workflow_dispatch:
+
+jobs:
+  jin18-deep-check:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Run deep check
+        run: node check_jin18_deep.js
+      - name: Commit report
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add jin18-report.md
+          git commit -m "jin18 deep check report ($(date -d '+8 hour' +'%Y-%m-%d %H:%M CST'))" || echo "no changes"
+          git push || echo "push skipped"
