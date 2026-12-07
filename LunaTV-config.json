@@ -9,7 +9,8 @@
     "dbzy.tv": {
       "name": "🎬豆瓣资源",
       "api": "https://caiji.dbzy5.com/api.php/provide/vod",
-      "detail": "https://dbzy.tv"
+      "detail": "https://dbzy.tv",
+      "_comment": "disabled 2026-12-07: dead per jin18 deep check"
     },
     "mtzy.me": {
       "name": "🎬茅台资源",
@@ -19,7 +20,8 @@
     "wolongzyw.com": {
       "name": "🎬卧龙资源",
       "api": "https://wolongzyw.com/api.php/provide/vod",
-      "detail": "https://wolongzyw.com"
+      "detail": "https://wolongzyw.com",
+      "_comment": "disabled 2026-12-07: dead per jin18 deep check"
     },
     "ikunzy.com": {
       "name": "🎬iKun资源",
@@ -39,7 +41,8 @@
     "cj.lzcaiji.com": {
       "name": "🎬量子资源",
       "api": "https://cj.lzcaiji.com/api.php/provide/vod",
-      "detail": "https://cj.lzcaiji.com"
+      "detail": "https://cj.lzcaiji.com",
+      "_comment": "disabled 2026-12-07: dead per jin18 deep check"
     },
     "360zy.com": {
       "name": "🎬360 资源",
@@ -84,7 +87,8 @@
     "api.wwzy.tv": {
       "name": "🎬旺旺资源",
       "api": "https://api.wwzy.tv/api.php/provide/vod",
-      "detail": "https://api.wwzy.tv"
+      "detail": "https://api.wwzy.tv",
+      "_comment": "disabled 2026-12-07: dead per jin18 deep check"
     },
     "www.subozy.com": {
       "name": "🎬速播资源",
@@ -99,7 +103,8 @@
     "p2100.net": {
       "name": "🎬飘零资源",
       "api": "https://p2100.net/api.php/provide/vod",
-      "detail": "https://p2100.net"
+      "detail": "https://p2100.net",
+      "_comment": "disabled 2026-12-07: dead per jin18 deep check"
     },
     "api.ukuapi88.com": {
       "name": "🎬U酷影视",
@@ -134,12 +139,14 @@
     "bdzy1.com": {
       "name": "🎬百度云zy",
       "api": "https://pz.v88.qzz.io/?url=https://api.apibdzy.com/api.php/provide/vod",
-      "detail": "https://bdzy1.com"
+      "detail": "https://bdzy1.com",
+      "_comment": "disabled 2026-12-07: dead per jin18 deep check"
     },
     "lovedan.net": {
       "name": "🎬艾旦影视",
       "api": "https://pz.v88.qzz.io/?url=https://lovedan.net/api.php/provide/vod",
-      "detail": "https://lovedan.net"
+      "detail": "https://lovedan.net",
+      "_comment": "disabled 2026-12-07: dead per jin18 deep check"
     },
     "lzizy.net": {
       "_comment": "备用",
